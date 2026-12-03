@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T03:07:11.235959+00:00",
+  "checked_at": "2026-12-03T07:52:18.944043+00:00",
   "offers": [
     {
       "id": "holafly-539e8bc414",
@@ -10,9 +10,9 @@
       "terms": "Use the code for the specified plan type. Only one promo code per purchase. Monthly plans are subscriptions.",
       "offer_url": "https://esim.holafly.com/data-plans/holafly-esim-discount-code/",
       "source_url": "https://esim.holafly.com/data-plans/holafly-esim-discount-code/",
-      "fetched_at": "2026-12-02T03:07:13.333562+00:00",
+      "fetched_at": "2026-12-03T07:52:21.096314+00:00",
       "evidence": "Short trips Code (5% off): MYESIMNOW5",
-      "source_sha256": "140e3b0b242037acb221327ed952365e464b83a48c132a3365814d9597cb1ffb",
+      "source_sha256": "3abdb2618b78efdbadc7982c1e8080c74326e63e816bc6faad445b2192deff4a",
       "status": "observed"
     },
     {
@@ -24,9 +24,9 @@
       "terms": "Use the code for the specified plan type. Only one promo code per purchase. Monthly plans are subscriptions.",
       "offer_url": "https://esim.holafly.com/data-plans/holafly-esim-discount-code/",
       "source_url": "https://esim.holafly.com/data-plans/holafly-esim-discount-code/",
-      "fetched_at": "2026-12-02T03:07:13.333562+00:00",
+      "fetched_at": "2026-12-03T07:52:21.096314+00:00",
       "evidence": "Monthly plans Code (10% off): MONTHLYPLAN10",
-      "source_sha256": "140e3b0b242037acb221327ed952365e464b83a48c132a3365814d9597cb1ffb",
+      "source_sha256": "3abdb2618b78efdbadc7982c1e8080c74326e63e816bc6faad445b2192deff4a",
       "status": "observed"
     },
     {
@@ -38,9 +38,9 @@
       "terms": "First purchase/top-up in the Ubigi app or selfcare portal. Monthly data plans are excluded.",
       "offer_url": "https://cellulardata.ubigi.com/help-center/faq/ubigi-esim-service/ubigi-welcome-with-our-promo-code-welcome10/?wmc-currency=USD",
       "source_url": "https://cellulardata.ubigi.com/help-center/faq/ubigi-esim-service/ubigi-welcome-with-our-promo-code-welcome10/?wmc-currency=USD",
-      "fetched_at": "2026-12-02T03:07:16.617567+00:00",
+      "fetched_at": "2026-12-03T07:52:24.563917+00:00",
       "evidence": "promotional code WELCOME10 to get 10% discount on your first eSIM data plan",
-      "source_sha256": "240974681f04d7065888ba388da11cbabf536898d8657ce0bd77f971a60133f8",
+      "source_sha256": "977d5ae8ddab8da87fba48efc2ff58e5289b66cb16af3e6cb9481e75fc4f3bef",
       "status": "observed"
     },
     {
@@ -52,7 +52,7 @@
       "terms": "Redeem in the RedteaGO app under Me / Redeem Promo Code. Applies to Japan fixed standard data plans. The source is a seasonal guide; confirm availability before purchase.",
       "offer_url": "https://shop.redteago.com/japan-esim-guide",
       "source_url": "https://shop.redteago.com/japan-esim-guide",
-      "fetched_at": "2026-12-02T03:07:18.394397+00:00",
+      "fetched_at": "2026-12-03T07:52:26.282871+00:00",
       "evidence": "Get 30% Off for Your Japan eSIM Use the code in-app and stay connected in Japan. Code: JAPANTRIP26",
       "source_sha256": "24640d0ade754245bf1f6ce775969dfe5b51a287f9394db1887cfdc0725e19ac",
       "status": "observed"
@@ -62,49 +62,49 @@
     {
       "provider": "airalo",
       "source_url": "https://www.airalo.com/m/features/airalo-discounts-deals",
-      "attempted_at": "2026-12-02T03:07:11.235968+00:00",
+      "attempted_at": "2026-12-03T07:52:18.944059+00:00",
       "status": "no_verified_offer",
       "count": 0,
-      "fetched_at": "2026-12-02T03:07:11.235968+00:00"
+      "fetched_at": "2026-12-03T07:52:18.944059+00:00"
     },
     {
       "provider": "holafly",
       "source_url": "https://esim.holafly.com/data-plans/holafly-esim-discount-code/",
-      "attempted_at": "2026-12-02T03:07:13.333562+00:00",
+      "attempted_at": "2026-12-03T07:52:21.096314+00:00",
       "status": "ok",
       "count": 2,
-      "fetched_at": "2026-12-02T03:07:13.333562+00:00"
+      "fetched_at": "2026-12-03T07:52:21.096314+00:00"
     },
     {
       "provider": "nomad",
       "source_url": "https://www.nomadesim.com/",
-      "attempted_at": "2026-12-02T03:07:14.908087+00:00",
+      "attempted_at": "2026-12-03T07:52:22.924306+00:00",
       "status": "no_verified_offer",
       "count": 0,
-      "fetched_at": "2026-12-02T03:07:14.908087+00:00"
+      "fetched_at": "2026-12-03T07:52:22.924306+00:00"
     },
     {
       "provider": "saily",
       "source_url": "https://saily.com/coupon//",
-      "attempted_at": "2026-12-02T03:07:16.518343+00:00",
+      "attempted_at": "2026-12-03T07:52:24.340054+00:00",
       "status": "unavailable",
       "reason": "HTTP 403"
     },
     {
       "provider": "ubigi",
       "source_url": "https://cellulardata.ubigi.com/help-center/faq/ubigi-esim-service/ubigi-welcome-with-our-promo-code-welcome10/?wmc-currency=USD",
-      "attempted_at": "2026-12-02T03:07:16.617567+00:00",
+      "attempted_at": "2026-12-03T07:52:24.563917+00:00",
       "status": "ok",
       "count": 1,
-      "fetched_at": "2026-12-02T03:07:16.617567+00:00"
+      "fetched_at": "2026-12-03T07:52:24.563917+00:00"
     },
     {
       "provider": "redteago",
       "source_url": "https://shop.redteago.com/japan-esim-guide",
-      "attempted_at": "2026-12-02T03:07:18.394397+00:00",
+      "attempted_at": "2026-12-03T07:52:26.282871+00:00",
       "status": "ok",
       "count": 1,
-      "fetched_at": "2026-12-02T03:07:18.394397+00:00"
+      "fetched_at": "2026-12-03T07:52:26.282871+00:00"
     }
   ]
 }
